@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 09:06">
+<yml_catalog date="2026-12-23 11:14">
   <shop>
     <name>LG Electronics Kazakhstan</name>
     <company>LG Electronics</company>
@@ -2098,7 +2098,7 @@ Hygiene Fresh™ 461л</name>
         <picture>https://www.lg.com/content/dam/channel/wcms/kz/wm-dryer-lg-styler/wm-pdp/f2y1ws5w/f2y1ws5w-gallery/450x450.jpg/jcr:content/renditions/thum-350x350.jpeg</picture>
         <vendor>LG Electronics</vendor>
       </offer>
-      <offer id="61397" available="true">
+      <offer id="61397" available="false">
         <name>Беспроводной пылесос LG CordZero™ A9X-MASTER Kompressor™, 220 Вт</name>
         <categoryId>5</categoryId>
         <url>https://www.lg.com/kz/vacuum-cleaners/cordless-vacuum-cleaners/a9x-master/</url>
@@ -2107,7 +2107,7 @@ Hygiene Fresh™ 461л</name>
         <picture>https://www.lg.com/content/dam/channel/wcms/kz/vcc/a9x-master/gallery/new/a9x-master-450.jpg/jcr:content/renditions/thum-350x350.jpeg</picture>
         <vendor>LG Electronics</vendor>
       </offer>
-      <offer id="61398" available="true">
+      <offer id="61398" available="false">
         <name>Беспроводной пылесос LG CordZero™ A9X-PET Kompressor™, 220 Вт</name>
         <categoryId>5</categoryId>
         <url>https://www.lg.com/kz/vacuum-cleaners/cordless-vacuum-cleaners/a9x-pet/</url>
